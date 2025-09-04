@@ -21,14 +21,13 @@ if not DATABASE_URL:
     DB_USER = os.getenv("DB_USER", "aiphone")
     DB_PASSWORD = os.getenv("DB_PASSWORD", "postgres123")
 
-
-  '''  # Database configuration
-DB_HOST=127.0.0.1
-DB_PORT=5432
-DB_NAME=aiphonedb
-DB_USER=aiphone
-DB_PASSWORD=postgres123
-DATABASE_URL=postgresql://aiphone:postgres123@127.0.0.1:5432/aiphonedb  '''
+    # Database configuration
+    # DB_HOST=127.0.0.1
+    # DB_PORT=5432
+    # DB_NAME=aiphonedb
+    # DB_USER=aiphone
+    # DB_PASSWORD=postgres123
+    # DATABASE_URL=postgresql://aiphone:postgres123@127.0.0.1:5432/aiphonedb
     
     # Construct the database URL
     DATABASE_URL = f"postgresql://{DB_USER}:{DB_PASSWORD}@{DB_HOST}:{DB_PORT}/{DB_NAME}"
